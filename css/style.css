@@ -539,8 +539,8 @@ background-color: #111321;
     transform: translateY(-2px);
 }
 .productss {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
 
   align-items: center;
   justify-content: center;
