@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eme shop</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo">EME <span>GAME</span></a>
+      <nav class="navbar">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="about.html">درباره ما</a>
+        <a href="product.html" class="active">فروشگاه</a>
+        <a href="#">تماس با ما</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="cart">ورود / ثبت نام</a>
+        <a href="#" class="cart">
+          <span class="cart-icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="23"
+              height="23"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+              />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main class="main">
+      <section>
+        <h1 class="t-h1">فروشگاه</h1>
+      </section>
+
+      <section class="product-filter" dir="rtl">
+        <h2 class="filter-title">فیلتر محصولات 🎮</h2>
+
+        <div class="filter-form">
+          <!-- جست‌وجوی محصول -->
+          <div class="filter-item">
+            <label for="search">جست‌وجوی محصول</label>
+            <input
+              type="search"
+              id="search"
+              placeholder="نام محصول دلخواه را وارد کنید..."
+            />
+          </div>
+
+          <!-- دسته‌بندی -->
+          <div class="filter-item">
+            <label for="category">دسته‌بندی</label>
+            <select id="category">
+              <option value="all">همه محصولات</option>
+              <option value="ps5">پلی‌استیشن ۵</option>
+              <option value="ps4">پلی‌استیشن ۴</option>
+              <option value="xbox">ایکس‌باکس</option>
+              <option value="nintendo">نینتندو</option>
+              <option value="hedset">هدست</option>
+            </select>
+          </div>
+
+          <!-- حداقل قیمت -->
+          <div class="filter-item">
+            <label for="min-price">حداقل قیمت (تومان)</label>
+            <input
+              type="number"
+              id="min-price"
+              placeholder="مثلاً 10000000"
+              min="0"
+            />
+          </div>
+
+          <!-- حداکثر قیمت -->
+          <div class="filter-item">
+            <label for="max-price">حداکثر قیمت (تومان)</label>
+            <input
+              type="number"
+              id="max-price"
+              placeholder="مثلاً 50000000"
+              min="0"
+            />
+          </div>
+
+          <!-- مرتب‌سازی قیمت -->
+          <div class="filter-item">
+            <label for="sort-price">مرتب‌سازی قیمت</label>
+            <select id="sort-price">
+              <option value="default">پیش‌فرض</option>
+              <option value="low">ارزان‌ترین</option>
+              <option value="high">گران‌ترین</option>
+            </select>
+          </div>
+
+          <!-- دکمه فیلتر -->
+          <button type="button" class="filter-button">اعمال فیلتر</button>
+        </div>
+      </section>
+
+      <section>
+        <div class="productss">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/product-1.jpg" alt="پلی استیشن ۵" />
+              <span class="product-badge">پرفروش</span>
+              <div class="off"><span>23%</span></div>
+            </div>
+
+            <div class="product-info">
+              <span class="category">PlayStation</span>
+
+              <h3>پلی استیشن ۵ اسلیم</h3>
+
+              <p class="description">
+                کنسول بازی سونی با کیفیت تصویر فوق‌العاده
+              </p>
+
+              <div class="product-bottom">
+                <div class="price-2">
+                  <span>قیمت محصول</span>
+                  <strong>۴۲,۰۰۰,۰۰۰ تومان</strong>
+                  <del>54,000,000</del>
+                </div>
+
+                <button class="buy-btn">خرید محصول</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/product-2.jpg" alt="ایکس باکس سری ایکس" />
+              <span class="product-badge">پرفروش</span>
+              <div class="off"><span>7%</span></div>
+            </div>
+
+            <div class="product-info">
+              <span class="category">Xbox</span>
+
+              <h3>ایکس باکس سری ایکس</h3>
+
+              <p class="description">
+                کنسول بازی ماکروسافت با کیفیت تصویر فوق‌العاده
+              </p>
+
+              <div class="product-bottom">
+                <div class="price-2">
+                  <span>قیمت محصول</span>
+                  <strong>۴۲,۰۰۰,۰۰۰ تومان</strong>
+                  <del>54,000,000</del>
+                </div>
+
+                <button class="buy-btn">خرید محصول</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/product-3.jpg" alt="پلی استیشن ۵" />
+              <span class="product-badge">محبوب</span>
+              <div class="off">24%</div>
+            </div>
+
+            <div class="product-info">
+              <span class="category">nitendo</span>
+
+              <h3>نیتندو سوییچ</h3>
+
+              <p class="description">
+                کنسول بازی دستی با کیفیت تصویر فوق‌العاده
+              </p>
+
+              <div class="product-bottom">
+                <div class="price-2">
+                  <span>قیمت محصول</span>
+                  <strong>۴,۰۰۰,۰۰۰ تومان</strong>
+                  <del>3,200,000</del>
+                </div>
+
+                <button class="buy-btn">خرید محصول</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/product-4.jpg" alt="پلی استیشن ۵" />
+              <span class="product-badge">پرفروش</span>
+            </div>
+
+            <div class="product-info">
+              <span class="category">PlayStation</span>
+
+              <h3>پلی استیشن ۵ اسلیم</h3>
+
+              <p class="description">
+                کنسول بازی سونی با کیفیت تصویر فوق‌العاده
+              </p>
+
+              <div class="product-bottom">
+                <div class="price-2">
+                  <span>قیمت محصول</span>
+                  <strong>۴۲,۰۰۰,۰۰۰ تومان</strong>
+                </div>
+
+                <button class="buy-btn">خرید محصول</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/product-5.jpg" alt="پلی استیشن ۵" />
+              <span class="product-badge">پرفروش</span>
+            </div>
+
+            <div class="product-info">
+              <span class="category">PlayStation</span>
+
+              <h3>پلی استیشن ۵ اسلیم</h3>
+
+              <p class="description">
+                کنسول بازی سونی با کیفیت تصویر فوق‌العاده
+              </p>
+
+              <div class="product-bottom">
+                <div class="price-2">
+                  <span>قیمت محصول</span>
+                  <strong>۴۲,۰۰۰,۰۰۰ تومان</strong>
+                </div>
+
+                <button class="buy-btn">خرید محصول</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/product-6.jpg" alt="پلی استیشن ۵" />
+              <span class="product-badge">پرفروش</span>
+            </div>
+
+            <div class="product-info">
+              <span class="category">PlayStation</span>
+
+              <h3>پلی استیشن ۵ اسلیم</h3>
+
+              <p class="description">
+                کنسول بازی سونی با کیفیت تصویر فوق‌العاده
+              </p>
+
+              <div class="product-bottom">
+                <div class="price-2">
+                  <span>قیمت محصول</span>
+                  <strong>۴۲,۰۰۰,۰۰۰ تومان</strong>
+                </div>
+
+                <button class="buy-btn">خرید محصول</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="med">
+        <a href="#">اینستاگرام</a>
+        <a href="#">تلگرام</a>
+        <a href="#">روبیکا</a>
+      </div>
+      <div class="pages">
+        <a href="#">صفحه اصلی</a>
+        <a href="about.html">درباره ما</a>
+        <a href="#">فروشگاه</a>
+      </div>
+      <div class="about">
+        <p>نجف آباد ,خیابان ولیعصر</p>
+        <p>emankafi1388@gmail.com</p>
+        <p>+989919175662</p>
+      </div>
+    </footer>
+  </body>
+</html>
